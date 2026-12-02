@@ -1255,3 +1255,18 @@ What changed because of it (time saved, bug caught, decision made):
 - `check-dist` would have failed on the new tags, so the own-origin allowance was added.
 - Decision: the image was changed from a scaled and padded copy to a crop on the owner's review, so the pixel font stays readable at link-preview size. The right part of the window is cut off.
 - No Git command was used. Nothing was committed.
+
+## 2026-12-02 - Hosting tasks housekeeping
+
+Surface: IDE
+
+Features: spec
+
+What I asked for: Tick the hosting tasks that were done long ago and add Done or Status lines in .kiro/specs/hosting/tasks.md, after checking the evidence for each. No other file, no commit.
+
+What Kiro did:
+- Ran `npm run build` (exit 0) and `npm run check:dist` (exit 0, printed ok). Ticked 2.1 and 3.1. Left 2.2 (skipped, optional) and 3.2 (open by design) unticked with a Status line. Parents 2 and 3 stay open with a Status line.
+- Evidence for 3.1: the live site was played through on 2026-11-06 and again on 2026-11-20 after later pushes. The hosting entry of 2026-11-06 itself says the dashboard steps were not yet done, so the date rests on the playthrough entry.
+
+What changed because of it (time saved, bug caught, decision made):
+- The task list now matches the real state. Nothing was committed.
